@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Pharmaceutical data constellation placeholder">
+  <rect width="1280" height="720" fill="#070A12"/>
+  <g opacity="0.18" stroke="#F8FAFC"><path d="M0 180h1280M0 360h1280M0 540h1280M160 0v720M440 0v720M720 0v720M1000 0v720"/></g>
+  <g stroke="#67E8F9" stroke-opacity="0.45" stroke-width="2"><path d="M230 450 395 280 560 350 700 210 870 410 1040 290"/><path d="M395 280 870 410 560 350 1040 290"/></g>
+  <g fill="#D6A84F"><circle cx="230" cy="450" r="8"/><circle cx="700" cy="210" r="9"/><circle cx="1040" cy="290" r="8"/></g>
+  <g fill="#67E8F9"><circle cx="395" cy="280" r="7"/><circle cx="560" cy="350" r="8"/><circle cx="870" cy="410" r="7"/></g>
+  <g stroke="#D6A84F" stroke-width="2" opacity="0.55"><rect x="170" y="120" width="220" height="86" rx="18" fill="none"/><rect x="830" y="500" width="260" height="92" rx="18" fill="none"/></g>
+</svg>

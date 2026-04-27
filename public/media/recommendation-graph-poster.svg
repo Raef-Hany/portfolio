@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Recommendation graph placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070A12"/><stop offset="1" stop-color="#17130D"/></linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <g stroke="#3B82F6" stroke-opacity="0.45" stroke-width="2">
+    <path d="M190 520 340 380 510 470 680 260 850 330 1040 185"/>
+    <path d="M300 180 510 470 770 560 850 330"/>
+    <path d="M190 520 770 560 1040 185 680 260 300 180"/>
+  </g>
+  <g fill="#D6A84F"><circle cx="190" cy="520" r="9"/><circle cx="510" cy="470" r="10"/><circle cx="850" cy="330" r="8"/><circle cx="1040" cy="185" r="11"/></g>
+  <g fill="#67E8F9"><circle cx="340" cy="380" r="7"/><circle cx="680" cy="260" r="9"/><circle cx="770" cy="560" r="7"/><circle cx="300" cy="180" r="8"/></g>
+  <g opacity="0.16" stroke="#F8FAFC"><path d="M0 620h1280M0 100h1280M80 0v720M1180 0v720"/></g>
+</svg>
