@@ -20,10 +20,9 @@ export default function HeroSection() {
             letterSpacing: '-2.46px',
           }}
         >
-          Building the systems that{' '}
-          <em className="not-italic text-white/65">turn data</em>
-          {' '}into{' '}
-          <em className="not-italic text-white/65">products that ship.</em>
+          I build AI systems
+          <br />
+          <em className="not-italic text-white/65">that actually ship.</em>
         </h1>
 
         <p className="text-white/85 text-base sm:text-lg max-w-2xl mt-8 leading-relaxed animate-fade-rise-delay">
@@ -31,7 +30,7 @@ export default function HeroSection() {
         </p>
 
         <a
-          href="#work"
+          href="#about"
           className="liquid-glass rounded-full px-14 py-5 text-base text-white mt-12 hover:scale-[1.03] transition-transform duration-200 cursor-pointer animate-fade-rise-delay-2"
         >
           Explore Work

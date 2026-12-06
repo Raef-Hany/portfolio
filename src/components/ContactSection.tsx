@@ -42,7 +42,7 @@ export default function ContactSection() {
                 className="liquid-glass rounded-full px-6 py-2.5 text-sm text-muted-foreground hover:text-foreground transition-colors duration-200 flex items-center gap-2"
               >
                 <Github className="w-4 h-4" />
-                GitHub
+                GitHub<span className="sr-only"> (opens in new tab)</span>
               </a>
               <a
                 href={profile.links.linkedin}
@@ -51,7 +51,7 @@ export default function ContactSection() {
                 className="liquid-glass rounded-full px-6 py-2.5 text-sm text-muted-foreground hover:text-foreground transition-colors duration-200 flex items-center gap-2"
               >
                 <Linkedin className="w-4 h-4" />
-                LinkedIn
+                LinkedIn<span className="sr-only"> (opens in new tab)</span>
               </a>
               <a
                 href={profile.links.resume}
@@ -59,7 +59,7 @@ export default function ContactSection() {
                 rel="noopener noreferrer"
                 className="liquid-glass rounded-full px-6 py-2.5 text-sm text-foreground hover:scale-[1.03] transition-transform duration-200"
               >
-                Resume ↗
+                Resume ↗<span className="sr-only"> (opens in new tab)</span>
               </a>
             </div>
           </div>

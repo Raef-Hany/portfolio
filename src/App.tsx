@@ -17,12 +17,14 @@ export default function App() {
       {/* Foreground content — every section sits on top of the canvas */}
       <div className="relative z-10 text-foreground">
         <Nav />
-        <HeroSection />
-        <MetricsSection />
-        <AboutSection />
-        <SkillsSection />
-        <ProjectsSection />
-        <ContactSection />
+        <main>
+          <HeroSection />
+          <AboutSection />
+          <MetricsSection />
+          <SkillsSection />
+          <ProjectsSection />
+          <ContactSection />
+        </main>
         <Footer />
       </div>
     </>

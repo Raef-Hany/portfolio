@@ -3,26 +3,34 @@ import FadeRise from './FadeRise'
 
 export default function MetricsSection() {
   return (
-    <section className="relative px-6 py-16">
+    <section id="metrics" aria-labelledby="metrics-eyebrow" className="relative px-6 py-20">
       <div className="section-scrim" />
       <div className="relative max-w-7xl mx-auto">
-        <div className="flex flex-wrap justify-center gap-4">
+        <FadeRise>
+          <p id="metrics-eyebrow" className="text-xs text-muted-foreground uppercase tracking-[0.25em] mb-3">By the numbers</p>
+          <h2 className="text-3xl sm:text-4xl font-normal mb-2" style={{ fontFamily: "'Instrument Serif', serif" }}>Numbers from the work.</h2>
+          <p className="text-muted-foreground text-sm mb-12 max-w-lg">One client engagement at CyberAgora, 2025. All production. No benchmarks, no demos.</p>
+        </FadeRise>
+        <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
           {profile.metrics.map((m, i) => (
-            <FadeRise key={m.label} delay={i * 0.07}>
-              <div className="liquid-glass-card rounded-2xl px-8 py-6 text-center min-w-[150px]">
+            <li key={m.label} className="last:col-span-2 sm:last:col-span-1">
+            <FadeRise delay={i * 0.07}>
+              <div className="liquid-glass-card rounded-2xl px-6 py-7 flex flex-col h-full">
                 <p
-                  className="text-3xl sm:text-4xl text-foreground font-normal"
+                  className="text-3xl sm:text-4xl text-foreground font-normal mb-2 tabular-nums"
                   style={{ fontFamily: "'Instrument Serif', serif" }}
                 >
                   {m.value}
                 </p>
-                <p className="text-xs text-muted-foreground mt-2 uppercase tracking-wider leading-snug max-w-[120px] mx-auto">
+                <p className="text-sm text-foreground/80 leading-snug mb-3">
                   {m.label}
                 </p>
+                <p className="text-xs text-muted-foreground leading-snug mt-auto">{m.context}</p>
               </div>
             </FadeRise>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   )

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import { cn } from '@/lib/utils'
 import { profile } from '@content/profile'
 import { Menu, X } from 'lucide-react'
@@ -15,6 +15,25 @@ export default function Nav() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileOpen, setMobileOpen] = useState(false)
   const [activeSection, setActiveSection] = useState('home')
+  const toggleRef = useRef<HTMLButtonElement>(null)
+
+  // Close the mobile menu on Escape (returning focus to the toggle) and when the layout becomes desktop.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setMobileOpen(false)
+        toggleRef.current?.focus()
+      }
+    }
+    const mq = window.matchMedia('(min-width: 768px)')
+    const onMq = () => mq.matches && setMobileOpen(false)
+    window.addEventListener('keydown', onKey)
+    mq.addEventListener('change', onMq)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      mq.removeEventListener('change', onMq)
+    }
+  }, [])
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40)
@@ -61,11 +80,12 @@ export default function Nav() {
         </a>
 
         {/* Desktop links */}
-        <nav className="hidden md:flex items-center gap-8">
+        <nav aria-label="Primary" className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
+              aria-current={activeSection === link.href.replace('#', '') ? 'location' : undefined}
               className={cn(
                 'text-sm transition-colors duration-200',
                 activeSection === link.href.replace('#', '')
@@ -85,14 +105,17 @@ export default function Nav() {
           rel="noopener noreferrer"
           className="hidden md:inline-block liquid-glass rounded-full px-6 py-2.5 text-sm text-foreground hover:scale-[1.03] transition-transform duration-200 shrink-0"
         >
-          Resume
+          Resume<span className="sr-only"> (opens in new tab)</span>
         </a>
 
         {/* Mobile hamburger */}
         <button
+          ref={toggleRef}
           className="md:hidden text-foreground p-1"
           onClick={() => setMobileOpen((o) => !o)}
           aria-label="Toggle menu"
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
         >
           {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
         </button>
@@ -100,7 +123,7 @@ export default function Nav() {
 
       {/* Mobile dropdown */}
       {mobileOpen && (
-        <div className="md:hidden liquid-glass px-6 py-6 flex flex-col gap-5 border-t border-white/5">
+        <nav id="mobile-menu" aria-label="Mobile" className="md:hidden liquid-glass px-6 py-6 flex flex-col gap-5 border-t border-white/5">
           {navLinks.map((link) => (
             <a
               key={link.href}
@@ -118,9 +141,9 @@ export default function Nav() {
             className="liquid-glass rounded-full px-6 py-2.5 text-sm text-foreground text-center mt-2"
             onClick={() => setMobileOpen(false)}
           >
-            Resume
+            Resume<span className="sr-only"> (opens in new tab)</span>
           </a>
-        </div>
+        </nav>
       )}
     </header>
   )

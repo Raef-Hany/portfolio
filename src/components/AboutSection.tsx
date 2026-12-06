@@ -9,7 +9,7 @@ export default function AboutSection() {
       <div className="relative max-w-7xl mx-auto">
         <FadeRise>
           <p className="text-xs text-muted-foreground uppercase tracking-[0.2em] mb-14">
-            About & Background
+            Who I am
           </p>
         </FadeRise>
 
@@ -32,10 +32,10 @@ export default function AboutSection() {
                 className="text-4xl sm:text-5xl font-normal leading-tight mb-8"
                 style={{ fontFamily: "'Instrument Serif', serif" }}
               >
-                AI Product Engineer.
+                Hi, I'm Raef.
                 <br />
                 <em className="not-italic text-muted-foreground">
-                  Builder at the edge of code and growth.
+                  I build AI systems that ship.
                 </em>
               </h2>
 
@@ -44,10 +44,7 @@ export default function AboutSection() {
               </p>
 
               <p className="text-muted-foreground text-sm leading-relaxed mb-10">
-                Based in Cairo, Egypt — remote-first, GMT+2, open to global teams. I
-                specialize in AI-powered recommendation systems, data-enrichment pipelines,
-                and product surfaces that convert. My work bridges engineering precision
-                with growth strategy.
+                Based in Cairo. Remote-first, GMT+2, open to global teams. The last year I spent building AI systems at CyberAgora — recommendation engines running on a million real customers, drug metadata pipelines, buyer segmentation models. Before that: Web3 integrations, Rust tools, full-stack builds, competitive programming. I don't specialize in one stack. I specialize in shipping.
               </p>
 
               <div className="flex items-center gap-3">
@@ -55,7 +52,7 @@ export default function AboutSection() {
                   href={profile.links.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="GitHub"
+                  aria-label="GitHub (opens in new tab)"
                   className="liquid-glass rounded-full p-3 text-muted-foreground hover:text-foreground transition-colors duration-200"
                 >
                   <Github className="w-4 h-4" />
@@ -64,7 +61,7 @@ export default function AboutSection() {
                   href={profile.links.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="LinkedIn"
+                  aria-label="LinkedIn (opens in new tab)"
                   className="liquid-glass rounded-full p-3 text-muted-foreground hover:text-foreground transition-colors duration-200"
                 >
                   <Linkedin className="w-4 h-4" />
@@ -82,7 +79,7 @@ export default function AboutSection() {
                   rel="noopener noreferrer"
                   className="liquid-glass rounded-full px-6 py-2.5 text-sm text-foreground hover:scale-[1.03] transition-transform duration-200 ml-2"
                 >
-                  View Resume
+                  View Resume<span className="sr-only"> (opens in new tab)</span>
                 </a>
               </div>
             </div>

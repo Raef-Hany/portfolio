@@ -22,9 +22,9 @@ export default function SkillsSection() {
           {profile.skills.map((cluster, i) => (
             <FadeRise key={cluster.cluster} delay={i * 0.07}>
               <div className="liquid-glass-card rounded-2xl p-6 h-full">
-                <p className="text-xs text-muted-foreground uppercase tracking-wider mb-5">
+                <h3 className="text-xs font-normal text-muted-foreground uppercase tracking-wider mb-5">
                   {cluster.cluster}
-                </p>
+                </h3>
                 <div className="flex flex-wrap gap-2">
                   {cluster.items.map((item) => (
                     <span

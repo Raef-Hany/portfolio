@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { type ReactNode } from 'react'
+import { useReducedMotion } from '@/lib/useReducedMotion'
 
 interface FadeRiseProps {
   children: ReactNode
@@ -8,6 +9,8 @@ interface FadeRiseProps {
 }
 
 export default function FadeRise({ children, delay = 0, className }: FadeRiseProps) {
+  const reduced = useReducedMotion()
+  if (reduced) return <div className={className}>{children}</div>
   return (
     <motion.div
       initial={{ opacity: 0, y: 24 }}

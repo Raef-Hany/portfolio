@@ -11,6 +11,9 @@ export default function Footer() {
         <p className="text-xs text-muted-foreground">
           {new Date().getFullYear()} — Cairo, Egypt. Built with React + Vite.
         </p>
+        <a href="#home" className="text-xs text-muted-foreground hover:text-foreground transition-colors">
+          Back to top
+        </a>
       </div>
     </footer>
   )

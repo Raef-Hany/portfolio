@@ -2,10 +2,10 @@ export const profile = {
   name: "Raef Hany",
   fullName: "Raef Hany Samuel Abd El Masih",
   headline:
-    "Growth-minded AI product engineer building systems that turn data, automation, and user behavior into shipped products.",
+    "I build AI systems that ship into production. Recommendation engines. Data pipelines. Dashboards that tell you what to do next.",
   subheadline:
-    "I build full-stack AI products, recommendation systems, data-enrichment APIs, and growth surfaces for teams that need both speed and substance.",
-  location: "Cairo, Egypt - Remote - GMT+2 - Open to global teams",
+    "Full-stack, AI-first. Past clients saw 4× accuracy gains and 335× faster APIs. I own features from schema design to launch.",
+  location: "Cairo, Egypt · GMT+2 · Remote-first · Open to global teams",
   email: "raefhany123@aucegypt.edu",
   links: {
     github: "https://github.com/Raef-Hany",
@@ -13,11 +13,11 @@ export const profile = {
     resume: "/images/resume.pdf"
   },
   metrics: [
-    { value: "1M", label: "customers analyzed" },
-    { value: "26K+", label: "products enriched" },
-    { value: "335x", label: "cache speedup" },
-    { value: "83.7%", label: "recommendation accuracy" },
-    { value: "1,023", label: "buyer personas generated" }
+    { value: "1M", label: "customers the AI runs on", context: "real pharmacy purchase data, in production" },
+    { value: "26K+", label: "products with clean metadata", context: "drug database, up from ~53% complete" },
+    { value: "335×", label: "faster after optimization", context: "SQLite caching cut response time" },
+    { value: "83.7%", label: "recommendation accuracy", context: "baseline was 20–30% before the pivot" },
+    { value: "1,023", label: "buyer profiles in the data", context: "no manual tagging — pure purchase patterns" }
   ],
   schemaSkills: [
     "React",
