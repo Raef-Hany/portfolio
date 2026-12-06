@@ -37,6 +37,9 @@ describe('index.html SEO', () => {
       ]),
     )
   })
+  it('robots.txt allows crawling', () => {
+    expect(readFileSync('public/robots.txt', 'utf8')).toMatch(/User-agent: \*\s+Allow: \//)
+  })
   it('og image and resume files exist', () => {
     expect(existsSync('public/images/og-raef-portfolio.jpg')).toBe(true)
     expect(existsSync('public/images/resume.pdf')).toBe(true)
