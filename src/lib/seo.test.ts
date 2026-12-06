@@ -18,7 +18,7 @@ describe('index.html SEO', () => {
     expect(html).toContain('name="twitter:title"')
   })
   it('uses absolute URLs on the live domain for image and canonical', () => {
-    const d = 'https://raef-hany.vercel.app'
+    const d = 'https://raef-portfolio-alpha.vercel.app'
     expect(html).toContain(`property="og:image" content="${d}/images/og-raef-portfolio.jpg"`)
     expect(html).toContain(`name="twitter:image" content="${d}/images/og-raef-portfolio.jpg"`)
     expect(html).toContain(`rel="canonical" href="${d}/"`)
