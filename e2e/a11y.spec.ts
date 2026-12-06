@@ -52,7 +52,7 @@ test.describe('landmarks and structure', () => {
   test('skill clusters are headings under the Stack h2', async ({ page }) => {
     await page.goto('/')
     const stack = page.locator('#stack')
-    await expect(stack.getByRole('heading', { level: 3 })).toHaveCount(6)
+    await expect(stack.getByRole('heading', { level: 3 })).toHaveCount(4)
   })
 
   test('external links tell assistive tech they open a new tab', async ({ page }) => {

@@ -18,8 +18,8 @@ export default function ContactSection() {
             Let&apos;s build something.
           </h2>
           <p className="text-muted-foreground text-base leading-relaxed mb-14">
-            Open to AI engineering roles, product collaborations, and systems work.
-            Based in Cairo — available globally, remote-first.
+            Open to AI engineering roles: recommendation systems, LLM agents and evaluation.
+            Based in Cairo, Egypt and available remotely.
           </p>
         </FadeRise>
 

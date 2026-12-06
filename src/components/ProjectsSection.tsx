@@ -67,21 +67,21 @@ export default function ProjectsSection() {
         <FadeRise>
           <p className="text-xs text-muted-foreground uppercase tracking-[0.25em] mb-3">Selected Work</p>
           <h2 className="text-4xl sm:text-5xl font-normal mb-4" style={{ fontFamily: "'Instrument Serif', serif" }}>Projects &amp; Systems.</h2>
-          <p className="text-muted-foreground text-base max-w-2xl mb-2">Production AI systems shipped at CyberAgora, plus side products and engineering experiments built on my own time.</p>
+          <p className="text-muted-foreground text-base max-w-2xl mb-2">Recommendation systems, agents and infrastructure from CyberAgora and WebDBTech, plus my own products, research and open-source work.</p>
         </FadeRise>
-        <GroupHeading kicker="01 — Production work" title="AI & data systems at CyberAgora." count={workProjects.length} />
+        <GroupHeading kicker="01 Experience" title="Work at CyberAgora and WebDBTech." count={workProjects.length} />
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           {featured.map((p, i) => <FadeRise key={p.slug} delay={i * 0.08}><FeaturedCard p={p} /></FadeRise>)}
         </div>
-        <div className="grid sm:grid-cols-2 gap-5">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {supporting.map((p, i) => <FadeRise key={p.slug} delay={i * 0.07}><CompactCard p={p} /></FadeRise>)}
         </div>
-        <GroupHeading kicker="02 — Side projects" title="Products I designed and shipped." count={sideProjects.length} />
+        <GroupHeading kicker="02 Projects" title="Products and research I own." count={sideProjects.length} />
         <div className="grid md:grid-cols-2 gap-6">
           {sideProjects.map((p, i) => <FadeRise key={p.slug} delay={i * 0.08}><FeaturedCard p={p} /></FadeRise>)}
         </div>
-        <GroupHeading kicker="03 — Engineering experiments" title="Research, coursework & explorations." count={experimentProjects.length} />
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <GroupHeading kicker="03 Research and open source" title="Thesis and public specifications." count={experimentProjects.length} />
+        <div className="grid sm:grid-cols-2 gap-5">
           {experimentProjects.map((p, i) => <FadeRise key={p.slug} delay={i * 0.05}><CompactCard p={p} /></FadeRise>)}
         </div>
       </div>

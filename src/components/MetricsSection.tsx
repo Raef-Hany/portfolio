@@ -9,7 +9,7 @@ export default function MetricsSection() {
         <FadeRise>
           <p id="metrics-eyebrow" className="text-xs text-muted-foreground uppercase tracking-[0.25em] mb-3">By the numbers</p>
           <h2 className="text-3xl sm:text-4xl font-normal mb-2" style={{ fontFamily: "'Instrument Serif', serif" }}>Numbers from the work.</h2>
-          <p className="text-muted-foreground text-sm mb-12 max-w-lg">One client engagement at CyberAgora, 2025. All production. No benchmarks, no demos.</p>
+          <p className="text-muted-foreground text-sm mb-12 max-w-lg">From my work at CyberAgora. Recommendation numbers come from time-based hold-out evaluation, not a leaky split.</p>
         </FadeRise>
         <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
           {profile.metrics.map((m, i) => (

@@ -2,10 +2,10 @@ export const profile = {
   name: "Raef Hany",
   fullName: "Raef Hany Samuel Abd El Masih",
   headline:
-    "I build AI systems that ship into production. Recommendation engines. Data pipelines. Dashboards that tell you what to do next.",
+    "AI Engineer: recommendation systems, LLM agents and evaluation. I build AI that ships into production and measure it honestly.",
   subheadline:
-    "Full-stack, AI-first. Past clients saw 4× accuracy gains and 335× faster APIs. I own features from schema design to launch.",
-  location: "Cairo, Egypt · GMT+2 · Remote-first · Open to global teams",
+    "At CyberAgora I built a two-way recommendation engine on 1M+ interactions from 170K+ customers, plus a read-only analytics agent in WhatsApp and Slack. I own work from the client's problem through launch and support.",
+  location: "AI Engineer | Cairo, Egypt | Remote",
   email: "raefhany123@aucegypt.edu",
   links: {
     github: "https://github.com/Raef-Hany",
@@ -13,51 +13,50 @@ export const profile = {
     resume: "/images/resume.pdf"
   },
   metrics: [
-    { value: "1M", label: "customers the AI runs on", context: "real pharmacy purchase data, in production" },
-    { value: "26K+", label: "products with clean metadata", context: "drug database, up from ~53% complete" },
-    { value: "335×", label: "faster after optimization", context: "SQLite caching cut response time" },
-    { value: "83.7%", label: "recommendation accuracy", context: "baseline was 20–30% before the pivot" },
-    { value: "1,023", label: "buyer profiles in the data", context: "no manual tagging — pure purchase patterns" }
+    { value: "1M+", label: "interactions from 170K+ customers", context: "pharmacy and water-delivery data behind the recommendation engine" },
+    { value: "28.6%", label: "hit rate@10 on 32,518 pharmacy customers", context: "time-based hold-out evaluation, after fixing a data leak behind an earlier 90% figure" },
+    { value: "2.66x", label: "average lift finding new buyers", context: "measured across five time windows" },
+    { value: "~109 ms", label: "per product-to-customer request", context: "served through a multi-tenant API" },
+    { value: "38", label: "business questions run after every change", context: "evaluation harness traced with LangSmith" }
   ],
   schemaSkills: [
-    "React",
-    "TypeScript",
-    "Next.js",
+    "Recommender systems",
+    "LLM agents",
+    "MCP",
+    "LangGraph",
+    "Evaluations",
+    "RAG",
     "Python",
     "FastAPI",
-    "Flask",
-    "Recommendation Systems",
-    "OpenAI APIs",
-    "SEO",
-    "A/B Testing",
-    "Analytics",
-    "Conversion Optimization",
-    "Data Engineering"
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Docker",
+    "Kubernetes",
+    "Ethereum"
   ],
+  education: {
+    school: "The American University in Cairo (AUC)",
+    degree: "BSc in Computer Science",
+    dates: "Sep 2021 - Jun 2025",
+    note: "Empower Scholarship recipient, chosen from tens of thousands of applicants."
+  },
   skills: [
     {
-      cluster: "Frontend",
-      items: ["React", "TypeScript", "Next.js", "Tailwind", "Motion", "Playwright", "Accessibility"]
+      cluster: "AI Engineering & Governance",
+      items: ["Recommender systems", "ALS matrix factorization", "Hybrid ranking", "Time-based evaluation", "Agentic AI", "LangGraph", "Claude Agent SDK", "OpenAI Agents SDK", "MCP", "Tool calling", "Structured output", "Guardrails", "Permission checks", "RBAC", "OAuth/SSO", "Tenant data isolation", "Evaluations", "LangSmith", "RAG", "pgvector", "Prompt caching", "Inference routing", "Llama, Mistral, Qwen", "vLLM", "Ollama", "LoRA", "Arabic dialect evaluation"]
     },
     {
-      cluster: "Backend",
-      items: ["Python", "FastAPI", "Flask", "Laravel", "REST APIs", "PostgreSQL", "MySQL", "SQLite", "Redis"]
+      cluster: "Backend & Cloud",
+      items: ["Python", "FastAPI", "Flask", "Django", "TypeScript", "Node.js", "Nest.js", "PHP", "Go", "PostgreSQL", "Redis", "ClickHouse", "REST", "GraphQL", "Playwright", "Docker", "Kubernetes", "AWS EKS", "GCP", "Helm", "ArgoCD", "Terraform", "CI/CD", "OpenShift", "Air-gapped deployment", "Prometheus", "Grafana", "ELK"]
     },
     {
-      cluster: "AI/Data",
-      items: ["OpenAI APIs", "LLM workflows", "Recommendation systems", "Embeddings", "Segmentation", "Forecasting", "pandas", "scikit-learn"]
+      cluster: "Blockchain",
+      items: ["Ethereum", "Solidity", "ERC-20/721", "ethers.js", "Wallets"]
     },
     {
-      cluster: "Growth/Product",
-      items: ["SEO/AEO", "A/B testing", "Analytics", "Conversion flows", "Landing messaging", "Dashboards", "Positioning"]
-    },
-    {
-      cluster: "Cloud/Infra",
-      items: ["Docker", "GCP", "AWS/Terraform patterns", "CI/CD", "Monitoring", "Sentry"]
-    },
-    {
-      cluster: "Creative",
-      items: ["Music", "Instagram content", "Cinematic design direction", "Storytelling"]
+      cluster: "Spoken Languages",
+      items: ["Arabic (native)", "English (fluent)", "French (basic)", "Spanish (beginner)"]
     }
   ]
 };

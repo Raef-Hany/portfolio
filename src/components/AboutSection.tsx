@@ -44,8 +44,11 @@ export default function AboutSection() {
               </p>
 
               <p className="text-muted-foreground text-sm leading-relaxed mb-10">
-                Based in Cairo. Remote-first, GMT+2, open to global teams. The last year I spent building AI systems at CyberAgora — recommendation engines running on a million real customers, drug metadata pipelines, buyer segmentation models. Before that: Web3 integrations, Rust tools, full-stack builds, competitive programming. I don't specialize in one stack. I specialize in shipping.
+                Based in Cairo, Egypt. R&amp;D Engineer (Applied AI &amp; Full-Stack Systems) at CyberAgora since June 2025, where I built a two-way recommendation engine for a pharmacy retailer and a water-delivery company, and a read-only analytics agent for WhatsApp and Slack. Since December 2023 I have also built back ends and blockchain integrations at WebDBTech (part-time, project-based). I measure my work honestly, down to catching my own data leak.
               </p>
+
+              <p className="text-muted-foreground text-sm leading-relaxed mb-10">
+                <span className="text-foreground/80">Education:</span> {profile.education.degree}, {profile.education.school}, {profile.education.dates}. {profile.education.note}</p>
 
               <div className="flex items-center gap-3">
                 <a

@@ -9,7 +9,7 @@ export default function Footer() {
           Raef<sup className="text-xs align-super">®</sup>
         </p>
         <p className="text-xs text-muted-foreground">
-          {new Date().getFullYear()} — Cairo, Egypt. Built with React + Vite.
+          {new Date().getFullYear()} Raef Hany, AI Engineer. Cairo, Egypt. Built with React + Vite.
         </p>
         <a href="#home" className="text-xs text-muted-foreground hover:text-foreground transition-colors">
           Back to top

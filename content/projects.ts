@@ -10,124 +10,130 @@ export type Project = {
 
 export const workProjects: Project[] = [
   {
-    "slug": "lead-generation",
-    "title": "Lead-Generation Recommendation Engine",
-    "kicker": "CyberAgora · United Pharmacies",
-    "summary": "Three-stage AI recommendation pipeline for 1M customers and 26K+ products. Pivoted from collaborative filtering (0% hit rate) to a content-based + hybrid approach reaching 90.3% precision and 83.7% accuracy — a 4× lift over industry baselines.",
+    "slug": "recommendation-engine",
+    "title": "Two-way Recommendation Engine",
+    "kicker": "CyberAgora | R&D Engineer, Jun 2025 - Present",
+    "summary": "Recommends the products a customer should see, and the customers to target for a product. Built for a pharmacy retailer and a water-delivery company with content scoring, ALS matrix factorization and a hybrid blend, served through a multi-tenant API. Found a data leak behind an earlier 90% hit rate and rebuilt the evaluation on time-based hold-outs.",
     "metrics": [
-      "1M customers",
-      "26K+ products",
-      "83.7% accuracy",
-      "90.3% precision",
-      "SAR 10–19M projected impact"
+      "1M+ interactions",
+      "170K+ customers",
+      "28.6% hit rate@10",
+      "2.66x average lift",
+      "~109 ms per request"
     ],
     "stack": [
       "Python",
-      "Flask",
-      "implicit ALS",
-      "pandas",
-      "scikit-learn",
-      "Multi-tenant APIs"
+      "ALS",
+      "Content scoring",
+      "Hybrid ranking",
+      "Multi-tenant API"
     ],
-    "category": "Work — AI/Data Systems"
+    "category": "Work: AI Engineering"
   },
   {
-    "slug": "raabetxtrct",
-    "title": "RaabetXtrct — Drug Enrichment API",
-    "kicker": "CyberAgora",
-    "summary": "Automated drug-metadata enrichment integrating OpenFDA, SFDA, and GPT extraction. Improved data completeness 47% and delivered a 335× cache speedup for downstream recommenders.",
+    "slug": "analytics-agent",
+    "title": "WhatsApp and Slack Analytics Agent",
+    "kicker": "CyberAgora | Staging pilot",
+    "summary": "An AI agent that turns plain questions into safe, read-only database queries via tool calling and MCP. A permission check runs before every answer, each customer's data stays separate, and webhooks are signed.",
     "metrics": [
-      "26,697 items exported",
-      "335× cache speedup",
-      "47% data completeness gain"
+      "Read-only queries",
+      "Per-tenant isolation",
+      "Staging pilot"
     ],
     "stack": [
-      "Flask",
-      "OpenAI",
-      "OpenFDA",
-      "SFDA",
-      "SQLite",
-      "GCP"
+      "MCP",
+      "Tool calling",
+      "WhatsApp",
+      "Slack",
+      "RBAC"
     ],
-    "category": "Work — AI/Data Systems"
+    "category": "Work: AI Engineering"
   },
   {
-    "slug": "customer-segmentation",
-    "title": "CustomerSegmentation",
-    "kicker": "CyberAgora · Persona engine",
-    "summary": "Tenant-aware persona engine generating 1,023 buyer profiles from purchase patterns — enabling household-level targeting across multiple personas per customer account.",
+    "slug": "evaluation-performance",
+    "title": "Evaluation Harness and Performance",
+    "kicker": "CyberAgora | Evaluation",
+    "summary": "38 real business questions run after every change, with traced runs in LangSmith. Prompt caching and model routing cut one test query from 17.5s to 10.4s and one step from 5.28s to about 77ms.",
     "metrics": [
-      "1,023 buyer profiles",
-      "Multi-tenant",
-      "Household-level targeting"
+      "38 evaluation questions",
+      "17.5s to 10.4s",
+      "5.28s to ~77ms"
     ],
     "stack": [
-      "Flask",
-      "MySQL",
-      "SQLite",
-      "OpenAI",
-      "Anthropic",
-      "scikit-learn"
+      "LangSmith",
+      "Prompt caching",
+      "Model routing"
     ],
-    "category": "Work — AI/Data Systems"
+    "category": "Work: AI Engineering"
   },
   {
-    "slug": "demand-planning",
-    "title": "Demand-Planning",
-    "kicker": "CyberAgora · Forecasting service",
-    "summary": "Forecasting microservice for store and warehouse demand using ARIMA + KNN/geospatial models on cached MSSQL windows, with new-store cold-start handling.",
-    "metrics": [
-      "36-month sales windows",
-      "New-store forecasting"
-    ],
+    "slug": "infrastructure",
+    "title": "Cloud and Infrastructure",
+    "kicker": "CyberAgora | Platform",
+    "summary": "Runs services on Docker and Kubernetes (AWS EKS, GCP) with CI/CD, GitOps and monitoring.",
     "stack": [
-      "Flask",
-      "ARIMA",
-      "KNN",
-      "MSSQL",
-      "SQLite",
       "Docker",
-      "GCP"
+      "Kubernetes",
+      "ArgoCD",
+      "Helm",
+      "Prometheus",
+      "Grafana",
+      "ELK"
     ],
-    "category": "Work — AI/Data Systems"
+    "category": "Work: Infrastructure"
+  },
+  {
+    "slug": "webdbtech",
+    "title": "Back-end and Blockchain Projects",
+    "kicker": "WebDBTech | Software Engineer, Dec 2023 - Mar 2026",
+    "summary": "Part-time, project-based back ends and integrations for remote clients, including blockchain, crypto wallets and payment transactions. Owned each project from the client's problem through launch and support.",
+    "stack": [
+      "Node.js",
+      "Nest.js",
+      "TypeScript",
+      "PHP",
+      "Django"
+    ],
+    "category": "Work: Back End"
   }
 ];
 
 export const sideProjects: Project[] = [
   {
     "slug": "job-applier",
-    "title": "Job Applier — AI SaaS",
-    "kicker": "Side product · End-to-end",
-    "summary": "AI-powered SaaS for resume tailoring, ATS scoring, cover-letter generation, form-answer orchestration, and application analytics. Shipped FastAPI services with PostgreSQL, Redis, Stripe, dashboards, A/B testing views, Playwright + a11y tests, and full launch positioning.",
+    "title": "AI Job Applier",
+    "kicker": "AI SaaS product | 2026 - Present",
+    "summary": "Owned end to end, alone: product, FastAPI and Next.js code, PostgreSQL, Redis, Docker, Stripe billing, API keys and rate limits, then launch. Built AI agents with LangSmith tracing and ran an external alpha with real users.",
     "metrics": [
-      "840 applications tracked",
-      "67 dashboard routes",
-      "Stripe billing live"
+      "392 tests",
+      "External alpha"
     ],
     "stack": [
-      "Next.js",
-      "React",
-      "TypeScript",
       "FastAPI",
+      "Next.js",
+      "TypeScript",
       "PostgreSQL",
       "Redis",
+      "Docker",
       "Stripe",
-      "Playwright"
+      "LangSmith"
     ],
     "category": "Side Project"
   },
   {
-    "slug": "meme-coin",
-    "title": "Meme Coin — Community Experiment",
-    "kicker": "Side · Content & community mechanics",
-    "summary": "A creative experiment in launch storytelling, on-chain token mechanics, and community content loops. Used as a testbed for visual identity, narrative pacing, and growth-loop design.",
-    "stack": [
-      "Solidity",
-      "Web3",
-      "Content Systems",
-      "Community"
+    "slug": "lattica-identity",
+    "title": "Lattica SDK Identity Research",
+    "kicker": "Sep 2026 | Open research",
+    "summary": "Checked a published SDK against its public specification: 0 of 126 real IDs matched. Wrote a spec-based implementation that matched 126 of 126, with tests and a fresh-install reproduction.",
+    "metrics": [
+      "0 of 126 matched",
+      "126 of 126 matched"
     ],
-    "category": "Side Project"
+    "stack": [
+      "Specification testing",
+      "Reproducible tests"
+    ],
+    "category": "Research"
   }
 ];
 
@@ -135,78 +141,28 @@ export const experimentProjects: Project[] = [
   {
     "slug": "paradroid",
     "title": "Paradroid",
-    "kicker": "Hallucination-mitigating AI assistant",
-    "summary": "Transformer-based assistant focused on reducing inaccurate outputs via custom axiomatic systems and retrieval-augmented reasoning. Optimized for edge / resource-constrained deployment.",
+    "kicker": "Undergraduate thesis | Sep 2024 - Jun 2025",
+    "summary": "Co-built a multi-agent reasoning system with a Logic Verifier Agent and a knowledge graph. Fine-tuned Llama 3.2 3B with LoRA, served with vLLM and Ollama.",
     "stack": [
-      "Transformers",
-      "RAG",
-      "Edge inference"
+      "Llama 3.2 3B",
+      "LoRA",
+      "vLLM",
+      "Ollama",
+      "Knowledge graph"
     ],
-    "category": "Engineering Experiment"
+    "category": "Research"
   },
   {
-    "slug": "rust-net-monitor",
-    "title": "Real-Time Network Traffic Monitor",
-    "kicker": "Rust · Multi-threaded",
-    "summary": "Per-PID bandwidth analyzer in Rust with packet capture, multi-threaded processing, and an Iced GUI rendering live network activity.",
+    "slug": "ethereum-eip",
+    "title": "Ethereum EIP",
+    "kicker": "Open-source contribution",
+    "summary": "Contributed to an Ethereum Improvement Proposal (EIP), a public design specification.",
     "stack": [
-      "Rust",
-      "Iced",
-      "Multi-threading",
-      "Packet capture"
+      "Ethereum",
+      "EIP",
+      "Open source"
     ],
-    "category": "Engineering Experiment"
-  },
-  {
-    "slug": "symphonia",
-    "title": "Symphonia",
-    "kicker": "Collaborative music library",
-    "summary": "Full-stack Next.js + Supabase web app for shared music libraries with personalized tagging and Spotify integration.",
-    "stack": [
-      "Next.js",
-      "React",
-      "Supabase",
-      "Spotify API"
-    ],
-    "category": "Engineering Experiment"
-  },
-  {
-    "slug": "horus-wallet",
-    "title": "Horus Wallet WordPress Plugin",
-    "kicker": "Web3 · WooCommerce",
-    "summary": "WordPress plugin integrating Horus Wallet (Web3) with Firebase auth and social logins — wallet creation, transaction signing, NFT minting, and WooCommerce checkout.",
-    "stack": [
-      "PHP",
-      "WordPress",
-      "Firebase",
-      "Solidity",
-      "WooCommerce"
-    ],
-    "category": "Engineering Experiment"
-  },
-  {
-    "slug": "codeforces-analytics",
-    "title": "Codeforces Analytics",
-    "kicker": "Data aggregation & analysis",
-    "summary": "Database-driven app to scrape, store, and visualize Codeforces user and problem-set data — schema design, scraper, and query layer.",
-    "stack": [
-      "Python",
-      "SQL",
-      "Web scraping",
-      "Visualization"
-    ],
-    "category": "Engineering Experiment"
-  },
-  {
-    "slug": "cpp-search-engine",
-    "title": "C++ Search Engine",
-    "kicker": "PageRank + CTR ranking",
-    "summary": "Search engine processing logical-operator queries with PageRank + dynamic Click-Through-Rate ranking on a web graph — iterative search and webpage opening.",
-    "stack": [
-      "C++",
-      "PageRank",
-      "Information retrieval"
-    ],
-    "category": "Engineering Experiment"
+    "category": "Open Source"
   }
 ];
+

@@ -3,7 +3,7 @@ import { profile } from '@content/profile'
 export default function HeroSection() {
   return (
     <section id="home" className="relative min-h-screen flex flex-col">
-      {/* Strong centered scrim — keeps the headline readable on any frame */}
+      {/* Strong centered scrim: keeps the headline readable on any frame */}
       <div className="hero-scrim" />
 
       {/* Hero content */}

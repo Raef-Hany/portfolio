@@ -18,7 +18,7 @@ export default function SkillsSection() {
           </h2>
         </FadeRise>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid sm:grid-cols-2 gap-5">
           {profile.skills.map((cluster, i) => (
             <FadeRise key={cluster.cluster} delay={i * 0.07}>
               <div className="liquid-glass-card rounded-2xl p-6 h-full">

@@ -17,7 +17,7 @@ import { useReducedMotion } from '@/lib/useReducedMotion'
 // ─── Config ──────────────────────────────────────────────
 const BACKGROUND_CONCURRENCY = 6
 const FRAME_VERSION = 'video-upscaled-1440-v2'
-const ZOOM_FACTOR  = 1.18      // mild zoom — hides any letterboxing
+const ZOOM_FACTOR  = 1.18      // mild zoom: hides any letterboxing
 const PARALLAX_X   = 22
 const PARALLAX_Y   = 14
 const CANVAS_SCALE = 1.04
@@ -252,7 +252,7 @@ export default function BackgroundScene() {
 
   return (
     <>
-      {/* Fixed full-screen canvas — sits behind everything */}
+      {/* Fixed full-screen canvas: sits behind everything */}
       <div
         className="fixed inset-0 -z-10 bg-black overflow-hidden"
         aria-hidden="true"
@@ -264,7 +264,7 @@ export default function BackgroundScene() {
         />
       </div>
 
-      {/* Loading overlay — covers the whole site until frames are ready */}
+      {/* Loading overlay: covers the whole site until frames are ready */}
       {!loaded && (
         <div
           role="progressbar"

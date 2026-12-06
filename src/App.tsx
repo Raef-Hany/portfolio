@@ -11,10 +11,10 @@ import Footer from '@/components/Footer'
 export default function App() {
   return (
     <>
-      {/* Fixed cinematic background — runs through every section */}
+      {/* Fixed cinematic background: runs through every section */}
       <BackgroundScene />
 
-      {/* Foreground content — every section sits on top of the canvas */}
+      {/* Foreground content: every section sits on top of the canvas */}
       <div className="relative z-10 text-foreground">
         <Nav />
         <main>
