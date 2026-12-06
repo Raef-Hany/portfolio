@@ -26,5 +26,5 @@ npm run test:e2e   # browser tests (set CHROMIUM_PATH to use an installed Chrome
 npm run build      # tsc -b && vite build -> dist/
 ```
 
-Deploy on Vercel with the settings in `vercel.json` (framework vite, output `dist`). Rebuild `dist/`
-before deploying; the committed copy can be stale.
+Deploy on Vercel with the settings in `vercel.json` (framework vite, output `dist`). Production is
+https://raef-portfolio-alpha.vercel.app, deployed from the `master` branch.
